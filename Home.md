@@ -37,7 +37,18 @@ Virtuaalikoneelle määritellään kiintolevy, joka voidaan luodan samalla kuin 
 
 > :warning: Oletuksena kiintolevyn koko on 127 GB, levyn koko OSTickettille voi olla esim 20 GB.
 
+![image](https://github.com/user-attachments/assets/9694efcb-bb04-4f5a-9fb1-ef853bf5627a)
 
+Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtumva asennus (1). Asennuksen voi tehdä myös oikealta DVD-asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4).
+
+```
+Name: HelpDeskMV
+Generation: Generation 2
+Memory: 4096 MB
+Network: NatSwitch
+Hard Disk: D:\Hyper-V\HelpDeskMV.vhdx (VHDX, dynamically expanding)
+Operating System: Will be installed at a later time
+```
 
 
 
