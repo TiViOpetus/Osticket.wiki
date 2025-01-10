@@ -49,6 +49,12 @@ Network: NatSwitch
 Hard Disk: D:\Hyper-V\HelpDeskMV.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed at a later time
 ```
+## Asetusten korjaaminen
 
+![image](https://github.com/user-attachments/assets/e275dc2b-08c6-45a3-9ea0-fb526e7a0356)
+
+![image](https://github.com/user-attachments/assets/74547988-9d26-4419-afc5-84b0439d57aa)
+
+> :warning: DVD-asema ei toimi, jos asennusmedia lisätään jälkikäteen. Valitse siis asennusmedian sijainti luontivaiheessa.
 
 
