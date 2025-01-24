@@ -55,6 +55,11 @@ Operating System: Will be installed at a later time
 
 ![image](https://github.com/user-attachments/assets/74547988-9d26-4419-afc5-84b0439d57aa)
 
-> :warning: DVD-asema ei toimi, jos asennusmedia lisätään jälkikäteen. Valitse siis asennusmedian sijainti luontivaiheessa.
+> :warning: DVD-asema ei toimi, jos asennusmedia lisätään jälkikäteen. Valitse siis asennusmedian sijainti luontivaiheessa. DVD-aseman toimimattomuus johtuu siitä, että käynnistysjärjestys asettaa verkkokäynnistyksen (PreBoot Execution Environment, PXE) ensimmäiseksi laitteeksi, josta käyttöjärjestelmää etsitään. Sille ei ole määritelty aikakatkaisua (timeout), joten virtuaalikoneen käynnistyminen jumittuu tähän vaiheeseen. `Firmware`-kuvakkeen avulla voi avata ikkunan, jossa DVD-asema saadaan siirrettyä ennen verkkokorttia, jolloin käynnistys onnistuu.
+
+![image](https://github.com/user-attachments/assets/224c8dcb-6a43-4bb5-bcb5-70d66d639796)
+
+Valitse `Firmware` (1), DVD-asema (2) ja siirrä se verkkokortin yläpuolelle (3).
+
 
 
